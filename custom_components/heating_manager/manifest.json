@@ -1,0 +1,12 @@
+{
+  "domain": "heating_manager",
+  "name": "Heating Manager",
+  "codeowners": ["@BenWolstencroft"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/BenWolstencroft/ha-heating-manager",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/BenWolstencroft/ha-heating-manager/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

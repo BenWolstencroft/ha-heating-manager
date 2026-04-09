@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Heating Manager Setup",
+        "description": "Configure your boiler and heating system. You can add TRV pairings after setup via the integration options.",
+        "data": {
+          "boiler_entity": "Boiler entity",
+          "boiler_mode": "Boiler control mode",
+          "manual_on_temperature": "Heating ON temperature",
+          "manual_off_temperature": "Heating OFF temperature",
+          "use_dynamic_temperature": "Dynamic temperature based on valve positions",
+          "check_valve_state": "Verify physical valve state",
+          "ignore_hvac_action": "Ignore HVAC action (use valve position only)",
+          "ignore_above_target": "Ignore TRVs above target temperature",
+          "min_valve_position_threshold": "Minimum valve position threshold",
+          "min_trvs_heating": "Minimum TRVs heating before boiler activates",
+          "polling_interval": "Polling interval"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Heating Manager is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "menu_options": {
+          "boiler_settings": "Boiler settings",
+          "add_trv": "Add TRV pairing",
+          "remove_trv": "Remove TRV pairing"
+        }
+      },
+      "boiler_settings": {
+        "title": "Boiler Settings",
+        "data": {
+          "boiler_entity": "Boiler entity",
+          "boiler_mode": "Boiler control mode",
+          "manual_on_temperature": "Heating ON temperature",
+          "manual_off_temperature": "Heating OFF temperature",
+          "use_dynamic_temperature": "Dynamic temperature based on valve positions",
+          "check_valve_state": "Verify physical valve state",
+          "ignore_hvac_action": "Ignore HVAC action (use valve position only)",
+          "ignore_above_target": "Ignore TRVs above target temperature",
+          "min_valve_position_threshold": "Minimum valve position threshold",
+          "min_trvs_heating": "Minimum TRVs heating before boiler activates",
+          "polling_interval": "Polling interval"
+        }
+      },
+      "add_trv": {
+        "title": "Add TRV Pairing",
+        "description": "Select a TRV and optionally pair it with external temperature and humidity sensors.",
+        "data": {
+          "trv_entity": "TRV climate entity",
+          "temperature_sensor": "External temperature sensor",
+          "humidity_sensor": "External humidity sensor",
+          "feed_external_temp": "Feed external temperature to TRV"
+        }
+      },
+      "remove_trv": {
+        "title": "Remove TRV Pairing",
+        "description": "Select a TRV pairing to remove.",
+        "data": {
+          "trv_entity": "TRV to remove"
+        }
+      }
+    },
+    "abort": {
+      "no_trvs_configured": "No TRV pairings configured yet."
+    },
+    "error": {
+      "trv_already_configured": "This TRV is already configured."
+    }
+  }
+}
